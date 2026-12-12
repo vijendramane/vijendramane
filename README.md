@@ -21,7 +21,7 @@ Feel free to explore my repositories and get in touch if you’d like to connect
 - 💬 **Ask Me About:** Gen AI, Agentic Systems, RAG, Machine Learning, Deep Learning, and physics.
 - 📝 **LinkedIn:** [vijendramane](https://www.linkedin.com/feed/)
 - 📝 **Blogs:** [vijendra on Medium](https://medium.com/@vijendramane1983)
-- **Portfolio:**[https://vijendra-portfolio-fawn.vercel.app/]
+- **Portfolio:**[vijendra-portfolio](https://vijendra-portfolio-fawn.vercel.app/)
 
 - 📫 **Get in Touch:**
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&tf=0&to=vijendramane1983@gmail.com)
